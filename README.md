@@ -1,5 +1,6 @@
 # 👋 Hi, I'm Dinesh  
 
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=1ABC9C&center=true&vCenter=true&lines=AI+%26+ML+Enthusiast;Full-Stack+Developer;Open-Source+Contributor;Lifelong+Learner" />
 </p>
